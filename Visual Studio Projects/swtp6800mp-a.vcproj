@@ -2,9 +2,9 @@
 <VisualStudioProject
 	ProjectType="Visual C++"
 	Version="9.00"
-	Name="SWTP"
+	Name="swtp6800mp-a"
 	ProjectGUID="{0ABAF350-853E-4A8F-8435-B583E29FB78C}"
-	RootNamespace="SWTP"
+	RootNamespace="swtp6800mp-a"
 	Keyword="Win32Proj"
 	TargetFrameworkVersion="131072"
 	>
@@ -19,7 +19,7 @@
 		<Configuration
 			Name="Debug|Win32"
 			OutputDirectory="..\BIN\NT\$(PlatformName)-$(ConfigurationName)"
-			IntermediateDirectory="..\BIN\NT\Project\simh\SWTP\$(PlatformName)-$(ConfigurationName)"
+			IntermediateDirectory="..\BIN\NT\Project\simh\swtp6800mp-a\$(PlatformName)-$(ConfigurationName)"
 			ConfigurationType="1"
 			InheritedPropertySheets="$(VCInstallDir)VCProjectDefaults\UpgradeFromVC71.vsprops"
 			CharacterSet="0"
@@ -42,7 +42,7 @@
 			<Tool
 				Name="VCCLCompilerTool"
 				Optimization="0"
-				AdditionalIncludeDirectories="./;../"
+				AdditionalIncludeDirectories="./;../;../swtp6800/swtp6800"
 				PreprocessorDefinitions="_CRT_NONSTDC_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS"
 				MinimalRebuild="true"
 				BasicRuntimeChecks="3"
@@ -64,10 +64,10 @@
 			<Tool
 				Name="VCLinkerTool"
 				AdditionalDependencies="wsock32.lib winmm.lib"
-				OutputFile="$(OutDir)\SWTP.exe"
+				OutputFile="$(OutDir)\swtp6800.exe"
 				LinkIncremental="2"
 				GenerateDebugInformation="true"
-				ProgramDatabaseFile="$(OutDir)\SWTP.pdb"
+				ProgramDatabaseFile="$(OutDir)\swtp68000.pdb"
 				SubSystem="1"
 				RandomizedBaseAddress="1"
 				DataExecutionPrevention="0"
@@ -98,7 +98,7 @@
 		<Configuration
 			Name="Release|Win32"
 			OutputDirectory="..\BIN\NT\$(PlatformName)-$(ConfigurationName)"
-			IntermediateDirectory="..\BIN\NT\Project\simh\SWTP\$(PlatformName)-$(ConfigurationName)"
+			IntermediateDirectory="..\BIN\NT\Project\simh\swtp6800mp-a\$(PlatformName)-$(ConfigurationName)"
 			ConfigurationType="1"
 			InheritedPropertySheets="$(VCInstallDir)VCProjectDefaults\UpgradeFromVC71.vsprops"
 			CharacterSet="0"
@@ -123,7 +123,7 @@
 				Optimization="2"
 				InlineFunctionExpansion="1"
 				OmitFramePointers="true"
-				AdditionalIncludeDirectories="./;../"
+				AdditionalIncludeDirectories="./;../;../swtp6800/swtp6800"
 				PreprocessorDefinitions="_CRT_NONSTDC_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS"
 				StringPooling="true"
 				RuntimeLibrary="0"
@@ -145,7 +145,7 @@
 			<Tool
 				Name="VCLinkerTool"
 				AdditionalDependencies="wsock32.lib winmm.lib"
-				OutputFile="$(OutDir)\SWTP.exe"
+				OutputFile="$(OutDir)\swtp68000.exe"
 				LinkIncremental="1"
 				GenerateDebugInformation="true"
 				SubSystem="1"
@@ -186,6 +186,42 @@
 			Filter="cpp;c;cxx;def;odl;idl;hpj;bat;asm"
 			>
 			<File
+				RelativePath="..\swtp6800\common\bootrom.c"
+				>
+			</File>
+			<File
+				RelativePath="..\swtp6800\common\dc-4.c"
+				>
+			</File>
+			<File
+				RelativePath="..\swtp6800\common\m6800.c"
+				>
+			</File>
+			<File
+				RelativePath="..\swtp6800\common\m6810.c"
+				>
+			</File>
+			<File
+				RelativePath="..\swtp6800\common\mp-8m.c"
+				>
+			</File>
+			<File
+				RelativePath="..\swtp6800\common\mp-a.c"
+				>
+			</File>
+			<File
+				RelativePath="..\swtp6800\swtp6800\mp-a_sys.c"
+				>
+			</File>
+			<File
+				RelativePath="..\swtp6800\common\mp-b2.c"
+				>
+			</File>
+			<File
+				RelativePath="..\swtp6800\common\mp-s.c"
+				>
+			</File>
+			<File
 				RelativePath="..\scp.c"
 				>
 			</File>
@@ -210,6 +246,10 @@
 				>
 			</File>
 			<File
+				RelativePath="..\sim_sock.c"
+				>
+			</File>
+			<File
 				RelativePath="..\sim_tape.c"
 				>
 			</File>
@@ -219,22 +259,6 @@
 			</File>
 			<File
 				RelativePath="..\sim_tmxr.c"
-				>
-			</File>
-			<File
-				RelativePath="..\swtp\swtp_cpu.c"
-				>
-			</File>
-			<File
-				RelativePath="..\swtp\swtp_dsk.c"
-				>
-			</File>
-			<File
-				RelativePath="..\swtp\swtp_sio.c"
-				>
-			</File>
-			<File
-				RelativePath="..\swtp\swtp_sys.c"
 				>
 			</File>
 		</Filter>
@@ -287,7 +311,7 @@
 				>
 			</File>
 			<File
-				RelativePath="..\swtp\swtp_defs.h"
+				RelativePath="..\swtp6800\swtp6800\swtp_defs.h"
 				>
 			</File>
 		</Filter>
