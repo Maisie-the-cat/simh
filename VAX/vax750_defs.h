@@ -115,6 +115,7 @@
 #define MT_CAER         39                              /* Cache error */
 #define MT_ACCS         40                              /* FPA control */
 #define MT_IORESET      55                              /* Unibus Init */
+#define MT_MAX          63                              /* last valid IPR */
 
 /* Machine specific reserved operand tests */
 
