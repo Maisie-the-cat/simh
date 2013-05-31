@@ -33,9 +33,11 @@
 
 /* DDCMP packet types */
 
-#define DDCMP_SOH 0201u   /* Numbered Data Message Identifier */
-#define DDCMP_ENQ 0005u   /* Control Message Identifier */
-#define DDCMP_DLE 0220u   /* Maintenance Message Identifier */
+#define DDCMP_SYN  0226u    /* Sync character on synchronous links */
+#define DDCMP_DEL  0377u    /* Sync character on asynchronous links */
+#define DDCMP_SOH  0201u    /* Numbered Data Message Identifier */
+#define DDCMP_ENQ  0005u    /* Control Message Identifier */
+#define DDCMP_DLE  0220u    /* Maintenance Message Identifier */
 
 /* Support routines */
 
