@@ -2,9 +2,9 @@
 <VisualStudioProject
 	ProjectType="Visual C++"
 	Version="9.00"
-	Name="VAX620"
+	Name="rtVAX1000"
 	ProjectGUID="{E359921B-DC18-42ED-AFB9-1FC603B9C1B3}"
-	RootNamespace="VAX620"
+	RootNamespace="rtVAX1000"
 	Keyword="Win32Proj"
 	TargetFrameworkVersion="131072"
 	>
@@ -19,7 +19,7 @@
 		<Configuration
 			Name="Debug|Win32"
 			OutputDirectory="..\BIN\NT\$(PlatformName)-$(ConfigurationName)"
-			IntermediateDirectory="..\BIN\NT\Project\simh\VAX620\$(PlatformName)-$(ConfigurationName)"
+			IntermediateDirectory="..\BIN\NT\Project\simh\rtVAX1000\$(PlatformName)-$(ConfigurationName)"
 			ConfigurationType="1"
 			InheritedPropertySheets="$(VCInstallDir)VCProjectDefaults\UpgradeFromVC71.vsprops"
 			CharacterSet="0"
@@ -74,7 +74,7 @@
 				LinkIncremental="1"
 				AdditionalLibraryDirectories="&quot;../../windows-build/winpcap/Wpdpack/Lib/&quot;"
 				GenerateDebugInformation="true"
-				ProgramDatabaseFile="$(OutDir)\VAX620.pdb"
+				ProgramDatabaseFile="$(OutDir)\rtVAX1000.pdb"
 				SubSystem="1"
 				RandomizedBaseAddress="1"
 				DataExecutionPrevention="0"
@@ -105,7 +105,7 @@
 		<Configuration
 			Name="Release|Win32"
 			OutputDirectory="..\BIN\NT\$(PlatformName)-$(ConfigurationName)"
-			IntermediateDirectory="..\BIN\NT\Project\simh\VAX620\$(PlatformName)-$(ConfigurationName)"
+			IntermediateDirectory="..\BIN\NT\Project\simh\rtVAX1000\$(PlatformName)-$(ConfigurationName)"
 			ConfigurationType="1"
 			InheritedPropertySheets="$(VCInstallDir)VCProjectDefaults\UpgradeFromVC71.vsprops"
 			CharacterSet="0"
@@ -305,6 +305,10 @@
 				>
 			</File>
 			<File
+				RelativePath="..\sim_video.c"
+				>
+			</File>
+			<File
 				RelativePath="..\VAX\vax630_io.c"
 				>
 			</File>
@@ -318,6 +322,10 @@
 			</File>
 			<File
 				RelativePath="..\VAX\vax630_syslist.c"
+				>
+			</File>
+			<File
+				RelativePath="..\VAX\vax_2681.c"
 				>
 			</File>
 			<File
@@ -341,6 +349,10 @@
 				>
 			</File>
 			<File
+				RelativePath="..\VAX\vax_lk.c"
+				>
+			</File>
+			<File
 				RelativePath="..\VAX\vax_mmu.c"
 				>
 			</File>
@@ -354,6 +366,14 @@
 			</File>
 			<File
 				RelativePath="..\VAX\vax_syscm.c"
+				>
+			</File>
+			<File
+				RelativePath="..\VAX\vax_vc.c"
+				>
+			</File>
+			<File
+				RelativePath="..\VAX\vax_vs.c"
 				>
 			</File>
 			<File
@@ -438,7 +458,15 @@
 				>
 			</File>
 			<File
+				RelativePath="..\sim_video.h"
+				>
+			</File>
+			<File
 				RelativePath="..\VAX\vax630_defs.h"
+				>
+			</File>
+			<File
+				RelativePath="..\VAX\vax_2681.h"
 				>
 			</File>
 			<File
