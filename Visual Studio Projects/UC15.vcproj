@@ -2,9 +2,9 @@
 <VisualStudioProject
 	ProjectType="Visual C++"
 	Version="9.00"
-	Name="IBM1130"
-	ProjectGUID="{D593C954-5115-4D15-ABDB-01B66006FF6F}"
-	RootNamespace="IBM1130"
+	Name="UC15"
+	ProjectGUID="{B5E9D32E-53F9-4C9B-B037-5A2D34E370CF}"
+	RootNamespace="UC15"
 	Keyword="Win32Proj"
 	TargetFrameworkVersion="131072"
 	>
@@ -19,7 +19,7 @@
 		<Configuration
 			Name="Debug|Win32"
 			OutputDirectory="..\BIN\NT\$(PlatformName)-$(ConfigurationName)"
-			IntermediateDirectory="..\BIN\NT\Project\simh\IBM1130\$(PlatformName)-$(ConfigurationName)"
+			IntermediateDirectory="..\BIN\NT\Project\simh\UC15\$(PlatformName)-$(ConfigurationName)"
 			ConfigurationType="1"
 			InheritedPropertySheets="$(VCInstallDir)VCProjectDefaults\UpgradeFromVC71.vsprops"
 			CharacterSet="0"
@@ -42,8 +42,8 @@
 			<Tool
 				Name="VCCLCompilerTool"
 				Optimization="0"
-				AdditionalIncludeDirectories="./;../;../ibm1130/"
-				PreprocessorDefinitions="WIN32;_CRT_NONSTDC_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_SECURE_NO_DEPRECATE;_CRT_NONSTDC_NO_DEPRECATE"
+				AdditionalIncludeDirectories="./;../;../PDP11/;../PDP18B/"
+				PreprocessorDefinitions="VM_PDP11;UC15;_CRT_NONSTDC_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS"
 				MinimalRebuild="true"
 				BasicRuntimeChecks="3"
 				RuntimeLibrary="1"
@@ -64,10 +64,10 @@
 			<Tool
 				Name="VCLinkerTool"
 				AdditionalDependencies="wsock32.lib winmm.lib"
-				OutputFile="$(OutDir)\IBM1130.exe"
+				OutputFile="$(OutDir)\UC15.exe"
 				LinkIncremental="2"
 				GenerateDebugInformation="true"
-				ProgramDatabaseFile="$(OutDir)\IBM1130.pdb"
+				ProgramDatabaseFile="$(OutDir)\UC15.pdb"
 				SubSystem="1"
 				RandomizedBaseAddress="1"
 				DataExecutionPrevention="0"
@@ -98,7 +98,7 @@
 		<Configuration
 			Name="Release|Win32"
 			OutputDirectory="..\BIN\NT\$(PlatformName)-$(ConfigurationName)"
-			IntermediateDirectory="..\BIN\NT\Project\simh\IBM1130\$(PlatformName)-$(ConfigurationName)"
+			IntermediateDirectory="..\BIN\NT\Project\simh\UC15\$(PlatformName)-$(ConfigurationName)"
 			ConfigurationType="1"
 			InheritedPropertySheets="$(VCInstallDir)VCProjectDefaults\UpgradeFromVC71.vsprops"
 			CharacterSet="0"
@@ -123,8 +123,8 @@
 				Optimization="2"
 				InlineFunctionExpansion="1"
 				OmitFramePointers="true"
-				AdditionalIncludeDirectories="./;../;../ibm1130/"
-				PreprocessorDefinitions="WIN32;_CRT_NONSTDC_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_SECURE_NO_DEPRECATE;_CRT_NONSTDC_NO_DEPRECATE"
+				AdditionalIncludeDirectories="./;../;../PDP11/;../PDP18B/"
+				PreprocessorDefinitions="VM_PDP11;UC15;_CRT_NONSTDC_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS"
 				StringPooling="true"
 				RuntimeLibrary="0"
 				EnableFunctionLevelLinking="true"
@@ -145,7 +145,7 @@
 			<Tool
 				Name="VCLinkerTool"
 				AdditionalDependencies="wsock32.lib winmm.lib"
-				OutputFile="$(OutDir)\IBM1130.exe"
+				OutputFile="$(OutDir)\UC15.exe"
 				LinkIncremental="1"
 				GenerateDebugInformation="true"
 				SubSystem="1"
@@ -186,55 +186,55 @@
 			Filter="cpp;c;cxx;def;odl;idl;hpj;bat;asm"
 			>
 			<File
-				RelativePath="..\ibm1130\ibm1130_cpu.c"
+				RelativePath="..\PDP11\pdp11_cis.c"
 				>
 			</File>
 			<File
-				RelativePath="..\ibm1130\ibm1130_cr.c"
+				RelativePath="..\PDP11\pdp11_cpu.c"
 				>
 			</File>
 			<File
-				RelativePath="..\ibm1130\ibm1130_disk.c"
+				RelativePath="..\PDP11\pdp11_cpumod.c"
 				>
 			</File>
 			<File
-				RelativePath="..\ibm1130\ibm1130_fmt.c"
+				RelativePath="..\PDP11\pdp11_cr.c"
 				>
 			</File>
 			<File
-				RelativePath="..\ibm1130\ibm1130_gdu.c"
+				RelativePath="..\PDP11\pdp11_fp.c"
 				>
 			</File>
 			<File
-				RelativePath="..\ibm1130\ibm1130_gui.c"
+				RelativePath="..\PDP11\pdp11_io.c"
 				>
 			</File>
 			<File
-				RelativePath="..\Ibm1130\ibm1130_plot.c"
+				RelativePath="..\PDP11\pdp11_io_lib.c"
 				>
 			</File>
 			<File
-				RelativePath="..\ibm1130\ibm1130_prt.c"
+				RelativePath="..\PDP11\pdp11_lp.c"
 				>
 			</File>
 			<File
-				RelativePath="..\Ibm1130\ibm1130_ptrp.c"
+				RelativePath="..\PDP11\pdp11_rh.c"
 				>
 			</File>
 			<File
-				RelativePath="..\Ibm1130\ibm1130_sca.c"
+				RelativePath="..\PDP11\pdp11_rk.c"
 				>
 			</File>
 			<File
-				RelativePath="..\ibm1130\ibm1130_stddev.c"
+				RelativePath="..\PDP11\pdp11_stddev.c"
 				>
 			</File>
 			<File
-				RelativePath="..\ibm1130\ibm1130_sys.c"
+				RelativePath="..\PDP11\pdp11_sys.c"
 				>
 			</File>
 			<File
-				RelativePath="..\Ibm1130\ibm1130_t2741.c"
+				RelativePath="..\PDP11\pdp11_uc15.c"
 				>
 			</File>
 			<File
@@ -251,6 +251,10 @@
 			</File>
 			<File
 				RelativePath="..\sim_fio.c"
+				>
+			</File>
+			<File
+				RelativePath="..\sim_shmem.c"
 				>
 			</File>
 			<File
@@ -275,31 +279,19 @@
 			Filter="h;hpp;hxx;hm;inl;inc"
 			>
 			<File
-				RelativePath="..\Ibm1130\dmsr2v12phases.h"
+				RelativePath="..\PDP11\pdp11_cpumod.h"
 				>
 			</File>
 			<File
-				RelativePath="..\Ibm1130\dmsr2v12slet.h"
+				RelativePath="..\PDP11\pdp11_cr_dat.h"
 				>
 			</File>
 			<File
-				RelativePath="..\ibm1130\ibm1130_conin.h"
+				RelativePath="..\PDP11\pdp11_defs.h"
 				>
 			</File>
 			<File
-				RelativePath="..\ibm1130\ibm1130_conout.h"
-				>
-			</File>
-			<File
-				RelativePath="..\ibm1130\ibm1130_defs.h"
-				>
-			</File>
-			<File
-				RelativePath="..\ibm1130\ibm1130_prtwheel.h"
-				>
-			</File>
-			<File
-				RelativePath="..\ibm1130\ibm1130res.h"
+				RelativePath="..\PDP11\pdp11_io_lib.h"
 				>
 			</File>
 			<File
@@ -324,6 +316,10 @@
 			</File>
 			<File
 				RelativePath="..\sim_rev.h"
+				>
+			</File>
+			<File
+				RelativePath="..\sim_shmem.h"
 				>
 			</File>
 			<File
