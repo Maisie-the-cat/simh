@@ -2,9 +2,9 @@
 <VisualStudioProject
 	ProjectType="Visual C++"
 	Version="9.00"
-	Name="InfoServer150VTX"
-	ProjectGUID="{4A8AA409-A793-444E-A03B-9D91E0EE4891}"
-	RootNamespace="InfoServer150VTX"
+	Name="VAXstation4000VLC"
+	ProjectGUID="{1AB7B087-9D64-48EA-A235-193DF85EB763}"
+	RootNamespace="VAXstation4000VLC"
 	Keyword="Win32Proj"
 	TargetFrameworkVersion="131072"
 	>
@@ -35,13 +35,16 @@
 				Name="VCXMLDataGeneratorTool"
 			/>
 			<Tool
+				Name="VCWebServiceProxyGeneratorTool"
+			/>
+			<Tool
 				Name="VCMIDLTool"
 			/>
 			<Tool
 				Name="VCCLCompilerTool"
 				Optimization="0"
 				AdditionalIncludeDirectories="../VAX/;../../windows-build/libSDL/SDL2-2.0.5/include;./;../;../slirp;../slirp_glue;../slirp_glue/qemu;../slirp_glue/qemu/win32/include;../../windows-build/winpcap/Wpdpack/Include;../../windows-build/PCRE/include/;../../windows-build/pthreads;../../windows-build/libSDL/SDL2-2.0.8/include;../../windows-build/libpng-1.6.18"
-				PreprocessorDefinitions="USE_INT64;USE_ADDR64;VM_VAX;VAX_420;VAX_412;USE_SHARED;_CRT_NONSTDC_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WINSOCK_DEPRECATED_NO_WARNINGS;PTW32_STATIC_LIB;USE_READER_THREAD;SIM_ASYNCH_IO;SIM_NEED_GIT_COMMIT_ID;HAVE_PCREPOSIX_H;PCRE_STATIC;HAVE_SLIRP_NETWORK;USE_SIMH_SLIRP_DEBUG"
+				PreprocessorDefinitions="USE_INT64;USE_ADDR64;VM_VAX;VAX_440;VAX_48;USE_SHARED;_CRT_NONSTDC_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WINSOCK_DEPRECATED_NO_WARNINGS;PTW32_STATIC_LIB;USE_READER_THREAD;SIM_ASYNCH_IO;SIM_NEED_GIT_COMMIT_ID;HAVE_PCREPOSIX_H;PCRE_STATIC;HAVE_SLIRP_NETWORK;USE_SIMH_SLIRP_DEBUG"
 				MinimalRebuild="true"
 				BasicRuntimeChecks="0"
 				RuntimeLibrary="1"
@@ -117,6 +120,9 @@
 				Name="VCXMLDataGeneratorTool"
 			/>
 			<Tool
+				Name="VCWebServiceProxyGeneratorTool"
+			/>
+			<Tool
 				Name="VCMIDLTool"
 			/>
 			<Tool
@@ -128,7 +134,7 @@
 				OmitFramePointers="true"
 				WholeProgramOptimization="true"
 				AdditionalIncludeDirectories="../VAX/;../../windows-build/libSDL/SDL2-2.0.5/include;./;../;../slirp;../slirp_glue;../slirp_glue/qemu;../slirp_glue/qemu/win32/include;../../windows-build/winpcap/Wpdpack/Include;../../windows-build/PCRE/include/;../../windows-build/pthreads;../../windows-build/libSDL/SDL2-2.0.8/include;../../windows-build/libpng-1.6.18"
-				PreprocessorDefinitions="USE_INT64;USE_ADDR64;VM_VAX;VAX_420;VAX_412;USE_SHARED;_CRT_NONSTDC_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WINSOCK_DEPRECATED_NO_WARNINGS;PTW32_STATIC_LIB;USE_READER_THREAD;SIM_ASYNCH_IO;SIM_NEED_GIT_COMMIT_ID;HAVE_PCREPOSIX_H;PCRE_STATIC;HAVE_SLIRP_NETWORK;USE_SIMH_SLIRP_DEBUG"
+				PreprocessorDefinitions="USE_INT64;USE_ADDR64;VM_VAX;VAX_440;VAX_48;USE_SHARED;_CRT_NONSTDC_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WINSOCK_DEPRECATED_NO_WARNINGS;PTW32_STATIC_LIB;USE_READER_THREAD;SIM_ASYNCH_IO;SIM_NEED_GIT_COMMIT_ID;HAVE_PCREPOSIX_H;PCRE_STATIC;HAVE_SLIRP_NETWORK;USE_SIMH_SLIRP_DEBUG"
 				StringPooling="true"
 				RuntimeLibrary="0"
 				EnableFunctionLevelLinking="true"
@@ -267,11 +273,11 @@
 				>
 			</File>
 			<File
-				RelativePath="..\VAX\vax420_sysdev.c"
+				RelativePath="..\VAX\vax440_sysdev.c"
 				>
 			</File>
 			<File
-				RelativePath="..\VAX\vax420_syslist.c"
+				RelativePath="..\VAX\vax440_syslist.c"
 				>
 			</File>
 			<File
@@ -279,27 +285,11 @@
 				>
 			</File>
 			<File
-				RelativePath="..\VAX\vax4xx_rd.c"
-				>
-			</File>
-			<File
-				RelativePath="..\VAX\vax4xx_rz80.c"
+				RelativePath="..\VAX\vax4xx_rz94.c"
 				>
 			</File>
 			<File
 				RelativePath="..\VAX\vax4xx_stddev.c"
-				>
-			</File>
-			<File
-				RelativePath="..\VAX\vax4xx_va.c"
-				>
-			</File>
-			<File
-				RelativePath="..\VAX\vax4xx_vc.c"
-				>
-			</File>
-			<File
-				RelativePath="..\VAX\vax4xx_ve.c"
 				>
 			</File>
 			<File
@@ -320,10 +310,6 @@
 			</File>
 			<File
 				RelativePath="..\VAX\vax_fpa.c"
-				>
-			</File>
-			<File
-				RelativePath="..\VAX\vax_gpx.c"
 				>
 			</File>
 			<File
@@ -588,15 +574,11 @@
 				>
 			</File>
 			<File
-				RelativePath="..\VAX\vax420_defs.h"
+				RelativePath="..\VAX\vax440_defs.h"
 				>
 			</File>
 			<File
 				RelativePath="..\VAX\vax_defs.h"
-				>
-			</File>
-			<File
-				RelativePath="..\VAX\vax_gpx.h"
 				>
 			</File>
 			<File
