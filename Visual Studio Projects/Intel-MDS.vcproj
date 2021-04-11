@@ -2,9 +2,9 @@
 <VisualStudioProject
 	ProjectType="Visual C++"
 	Version="9.00"
-	Name="isys8024"
-	ProjectGUID="{ACCC3A24-56CD-4543-81F3-5F6A5E24F338}"
-	RootNamespace="isys8024"
+	Name="Intel-MDS"
+	ProjectGUID="{8215DBE5-87C4-4929-960C-30B28D73B9FE}"
+	RootNamespace="Intel-MDS"
 	Keyword="Win32Proj"
 	TargetFrameworkVersion="131072"
 	>
@@ -25,8 +25,8 @@
 			>
 			<Tool
 				Name="VCPreBuildEventTool"
-				Description="Check for required build dependencies &amp; git commit id"
-				CommandLine="Pre-Build-Event.cmd &quot;$(TargetDir)$(TargetName).exe&quot; LIBPCRE"
+				Description="Build Dependent ROM include File(s) &amp; Check for required build dependencies &amp; git commit id"
+				CommandLine="Pre-Build-Event.cmd &quot;$(TargetDir)$(TargetName).exe&quot; LIBPCRE ROM BUILD LIBSDL"
 			/>
 			<Tool
 				Name="VCCustomBuildTool"
@@ -40,8 +40,8 @@
 			<Tool
 				Name="VCCLCompilerTool"
 				Optimization="0"
-				AdditionalIncludeDirectories="../Intel-Systems/isys8024/;./;../;../slirp;../slirp_glue;../slirp_glue/qemu;../slirp_glue/qemu/win32/include;../../windows-build/include;;../../windows-build/include/SDL2"
-				PreprocessorDefinitions="_CRT_NONSTDC_NO_WARNINGS;SIM_BUILD_TOOL=simh-Visual-Studio-Project;_CRT_NONSTDC_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WINSOCK_DEPRECATED_NO_WARNINGS;SIM_NEED_GIT_COMMIT_ID;HAVE_PCRE_H;PCRE_STATIC"
+				AdditionalIncludeDirectories="../Intel-Systems/Intel-MDS/;../../windows-build/PCRE/include;./;../;../../windows-build/include;;../../windows-build/include/SDL2"
+				PreprocessorDefinitions="SIM_BUILD_TOOL=simh-Visual-Studio-Project;_CRT_NONSTDC_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WINSOCK_DEPRECATED_NO_WARNINGS;SIM_NEED_GIT_COMMIT_ID;HAVE_PCRE_H;PCRE_STATIC"
 				KeepComments="false"
 				BasicRuntimeChecks="0"
 				RuntimeLibrary="1"
@@ -62,7 +62,8 @@
 			/>
 			<Tool
 				Name="VCLinkerTool"
-				AdditionalDependencies="libcmtd.lib wsock32.lib winmm.lib Iphlpapi.lib pcrestaticd.lib SDL2-StaticD.lib SDL2_ttf-StaticD.lib freetype2412MT_D.lib libpng16.lib zlib.lib dxguid.lib Imm32.lib Version.lib"
+				AdditionalOptions="/fixed:no"
+				AdditionalDependencies="libcmtd.lib wsock32.lib winmm.lib Iphlpapi.lib pcrestaticd.lib dxguid.lib Imm32.lib Version.lib"
 				LinkIncremental="1"
 				AdditionalLibraryDirectories="../../windows-build/lib/Debug/"
 				GenerateDebugInformation="true"
@@ -93,8 +94,6 @@
 			/>
 			<Tool
 				Name="VCPostBuildEventTool"
-				Description="Running Available Tests"
-				CommandLine="Post-Build-Event.cmd Intel-Systems\isys8024 &quot;$(TargetDir)$(TargetName).exe&quot;"
 			/>
 		</Configuration>
 		<Configuration
@@ -106,8 +105,8 @@
 			>
 			<Tool
 				Name="VCPreBuildEventTool"
-				Description="Check for required build dependencies &amp; git commit id"
-				CommandLine="Pre-Build-Event.cmd &quot;$(TargetDir)$(TargetName).exe&quot; LIBPCRE"
+				Description="Build Dependent ROM include File(s) &amp; Check for required build dependencies &amp; git commit id"
+				CommandLine="Pre-Build-Event.cmd &quot;$(TargetDir)$(TargetName).exe&quot; LIBPCRE ROM BUILD LIBSDL"
 			/>
 			<Tool
 				Name="VCCustomBuildTool"
@@ -121,11 +120,14 @@
 			<Tool
 				Name="VCCLCompilerTool"
 				Optimization="2"
-				InlineFunctionExpansion="1"
+				InlineFunctionExpansion="2"
+				EnableIntrinsicFunctions="true"
+				FavorSizeOrSpeed="1"
 				OmitFramePointers="true"
 				WholeProgramOptimization="true"
-				AdditionalIncludeDirectories="../Intel-Systems/isys8024/;./;../;../slirp;../slirp_glue;../slirp_glue/qemu;../slirp_glue/qemu/win32/include;../../windows-build/include;;../../windows-build/include/SDL2"
-				PreprocessorDefinitions="_CRT_NONSTDC_NO_WARNINGS;SIM_BUILD_TOOL=simh-Visual-Studio-Project;_CRT_NONSTDC_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WINSOCK_DEPRECATED_NO_WARNINGS;SIM_NEED_GIT_COMMIT_ID;HAVE_PCRE_H;PCRE_STATIC"
+				AdditionalIncludeDirectories="../Intel-Systems/Intel-MDS/;../../windows-build/PCRE/include;./;../;../../windows-build/include;;../../windows-build/include/SDL2"
+				PreprocessorDefinitions="SIM_BUILD_TOOL=simh-Visual-Studio-Project;_CRT_NONSTDC_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;_WINSOCK_DEPRECATED_NO_WARNINGS;SIM_NEED_GIT_COMMIT_ID;HAVE_PCRE_H;PCRE_STATIC"
+				KeepComments="false"
 				StringPooling="true"
 				RuntimeLibrary="0"
 				EnableFunctionLevelLinking="true"
@@ -145,7 +147,8 @@
 			/>
 			<Tool
 				Name="VCLinkerTool"
-				AdditionalDependencies="libcmt.lib wsock32.lib winmm.lib Iphlpapi.lib pcrestatic.lib SDL2-Static.lib SDL2_ttf-Static.lib freetype2412MT.lib libpng16.lib zlib.lib dxguid.lib Imm32.lib Version.lib"
+				AdditionalOptions="/fixed:no"
+				AdditionalDependencies="libcmt.lib wsock32.lib winmm.lib Iphlpapi.lib pcrestatic.lib dxguid.lib Imm32.lib Version.lib"
 				LinkIncremental="1"
 				AdditionalLibraryDirectories="../../windows-build/lib/Release/"
 				GenerateDebugInformation="false"
@@ -179,8 +182,6 @@
 			/>
 			<Tool
 				Name="VCPostBuildEventTool"
-				Description="Running Available Tests"
-				CommandLine="Post-Build-Event.cmd Intel-Systems\isys8024 &quot;$(TargetDir)$(TargetName).exe&quot;"
 			/>
 		</Configuration>
 	</Configurations>
@@ -191,6 +192,18 @@
 			Name="Source Files"
 			Filter="cpp;c;cxx;def;odl;idl;hpj;bat;asm"
 			>
+			<File
+				RelativePath="..\Intel-Systems\common\cpu.c"
+				>
+			</File>
+			<File
+				RelativePath="..\Intel-Systems\common\front_panel.c"
+				>
+			</File>
+			<File
+				RelativePath="..\Intel-Systems\common\i3214.c"
+				>
+			</File>
 			<File
 				RelativePath="..\Intel-Systems\common\i8080.c"
 				>
@@ -216,7 +229,23 @@
 				>
 			</File>
 			<File
+				RelativePath="..\Intel-Systems\Intel-MDS\imds_sys.c"
+				>
+			</File>
+			<File
+				RelativePath="..\Intel-Systems\common\ioc-cont.c"
+				>
+			</File>
+			<File
+				RelativePath="..\Intel-Systems\common\ipc-cont.c"
+				>
+			</File>
+			<File
 				RelativePath="..\Intel-Systems\common\iram8.c"
+				>
+			</File>
+			<File
+				RelativePath="..\Intel-Systems\common\irq.c"
 				>
 			</File>
 			<File
@@ -244,15 +273,19 @@
 				>
 			</File>
 			<File
-				RelativePath="..\Intel-Systems\isys8024\isbc8024.c"
+				RelativePath="..\Intel-Systems\common\mem.c"
 				>
 			</File>
 			<File
-				RelativePath="..\Intel-Systems\isys8024\isys8024_sys.c"
+				RelativePath="..\Intel-Systems\common\monitor.c"
 				>
 			</File>
 			<File
 				RelativePath="..\Intel-Systems\common\multibus.c"
+				>
+			</File>
+			<File
+				RelativePath="..\Intel-Systems\common\port.c"
 				>
 			</File>
 			<File
@@ -297,6 +330,10 @@
 			</File>
 			<File
 				RelativePath="..\sim_video.c"
+				>
+			</File>
+			<File
+				RelativePath="..\Intel-Systems\common\sys.c"
 				>
 			</File>
 			<File
@@ -361,7 +398,7 @@
 				>
 			</File>
 			<File
-				RelativePath="..\Intel-Systems\isys8024\system_defs.h"
+				RelativePath="..\Intel-Systems\Intel-MDS\system_defs.h"
 				>
 			</File>
 		</Filter>
